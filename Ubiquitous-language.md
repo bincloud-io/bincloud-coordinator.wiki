@@ -7,4 +7,4 @@
 **File** is an *entity* representing any physical binary file is represented by **resource** and stored in the cloud filesystem.
 
 ### File uploading
-**File uploading** is an *entity* representing the file uploading trying fact rather than **file** represented only successfully uploaded resource
+**File uploading** is an *entity* representing the file uploading trying fact rather than **file** represented only successfully uploaded resource.
