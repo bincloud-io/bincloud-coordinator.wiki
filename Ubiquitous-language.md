@@ -1,5 +1,3 @@
-# Bincloud coordinator ubiquitous language
-
 ## Stored resources accounting bounded context
 
 ### Resource
